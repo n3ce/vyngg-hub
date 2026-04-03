@@ -1,0 +1,28 @@
+{
+  "tabs": [
+    {
+      "name": "The Armory",
+      "scripts": [
+        {
+          "name": "VYNGG",
+          "description": "Free!",
+          "type": "free",
+          "code": "loadstring(game:HttpGet(\"https://api.luarmor.net/files/v4/loaders/df4ea0966a9c03b0a9b3319b6af76b4f.lua\"))()",
+          "priority": 100
+        }
+      ]
+    },
+    {
+      "name": "The Tower",
+      "scripts": [
+        {
+          "name": "VYNGG",
+          "description": "Free!",
+          "type": "free",
+          "code": "loadstring(game:HttpGet(\"https://api.luarmor.net/files/v4/loaders/ecc4d465ef54d8c66d2f3672ac1041c5.lua\"))()",
+          "priority": 100
+        }
+      ]
+    }
+  ]
+}
